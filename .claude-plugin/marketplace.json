@@ -1,0 +1,14 @@
+{
+  "name": "thehahndev-skills",
+  "owner": {
+    "name": "thehahndev"
+  },
+  "description": "Personal Claude skills by thehahndev",
+  "plugins": [
+    {
+      "name": "thehahndev",
+      "source": "./",
+      "description": "Personal skills: brief, wrap, rundown"
+    }
+  ]
+}
