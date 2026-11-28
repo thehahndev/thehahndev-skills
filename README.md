@@ -1,6 +1,6 @@
 # thehahndev-skills
 
-Personal Claude skills (`brief`, `wrap`, `rundown`) packaged as a plugin marketplace.
+Personal Claude skills (`brief`, `wrap`, `rundown`, `coordinator`) packaged as a plugin marketplace.
 
 ## Install (Claude Code)
 
@@ -9,7 +9,7 @@ Personal Claude skills (`brief`, `wrap`, `rundown`) packaged as a plugin marketp
 /plugin install thehahndev@thehahndev-skills
 ```
 
-Skills appear as `thehahndev:brief`, `thehahndev:wrap` and `thehahndev:rundown`.
+Skills appear as `thehahndev:brief`, `thehahndev:wrap`, `thehahndev:rundown` and `thehahndev:coordinator`.
 
 ## Update
 
