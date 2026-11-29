@@ -9,7 +9,7 @@ Personal Claude skills (`ask`, `brief`, `wrap`, `rundown`, `coordinator`) packag
 /plugin install thehahndev@thehahndev-skills
 ```
 
-Skills appear as `thehahndev:ask`, `thehahndev:brief`, `thehahndev:wrap`, `thehahndev:rundown` and `thehahndev:coordinator`.
+Skills appear with the `thehahndev:` prefix, such as `thehahndev:ask`.
 
 ## Update
 
