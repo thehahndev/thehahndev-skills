@@ -1,0 +1,1 @@
+Before a PR, have a fresh subagent apply the no-op test in `mattpocock-skills:writing-for-agents` to every line of each changed skill. Settle doubts with `scripts/try-skill.mjs` when a run is cheap and safe.
