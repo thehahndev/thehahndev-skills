@@ -1,6 +1,6 @@
 # thehahndev-skills
 
-Personal Claude skills (`ask`, `brief`, `wrap`, `rundown`, `coordinator`) packaged as a plugin marketplace.
+Personal Claude skills (`ask`, `brief`, `wrap`, `rundown`, `coordinator`, `remind`, `tidy`) packaged as a plugin marketplace.
 
 ## Install (Claude Code)
 
