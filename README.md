@@ -16,14 +16,18 @@ Skills appear with the `thehahndev:` prefix, such as `thehahndev:ask`.
 Edit a skill under `skills/`, bump `version` in `.claude-plugin/plugin.json`, and open a pull request. It can merge once `check` passes.
 After the merge, on each machine: `/plugin marketplace update thehahndev-skills` (or enable auto-update under `/plugin` → Marketplaces).
 
-## Writing instructions
+## Instructions
 
-`instructions/writing.md` holds the writing instructions for every Claude Code session. It is the only copy.
+`instructions/` holds the instructions that every Claude Code session loads. Each file is the only copy.
 
-Each machine and each cloud environment has a one-line `~/.claude/CLAUDE.md` that imports it:
+- `index.md` imports the other files. A new instruction file needs one new line here.
+- `writing.md` holds the communication instructions.
+- `engineering.md` holds the engineering requirements.
+
+Each machine and each cloud environment has a `~/.claude/CLAUDE.md` that imports the index:
 
 ```
-@~/.claude/plugins/marketplaces/thehahndev-skills/instructions/writing.md
+@~/.claude/plugins/marketplaces/thehahndev-skills/instructions/index.md
 ```
 
 A cloud environment's setup script writes that line. An edit needs no version bump.
